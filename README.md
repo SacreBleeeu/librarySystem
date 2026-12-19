@@ -1,2 +1,1 @@
-# librarySystem
-librarySystem proekti
+# LibraryManagementSystem

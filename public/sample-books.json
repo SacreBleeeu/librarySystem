@@ -1,0 +1,65 @@
+[
+    {
+        "title": "The Knight in the Panther's Skin",
+        "author": "Shota Rustaveli",
+        "genre": "Poetry",
+        "status": "Available",
+        "borrower": "",
+        "type": "Book",
+        "addedAt": "2026-12-01T10:00:00"
+    },
+    {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "genre": "Technology",
+        "status": "Borrowed",
+        "borrower": "Nino",
+        "type": "Book",
+        "addedAt": "2026-12-03T12:30:00"
+    },
+    {
+        "title": "Eloquent JavaScript",
+        "author": "Marijn Haverbeke",
+        "genre": "Technology",
+        "status": "Borrowed",
+        "borrower": "Giorgi",
+        "type": "EBook",
+        "addedAt": "2026-12-10T09:15:00"
+    },
+    {
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "genre": "Science",
+        "status": "Reserved",
+        "borrower": "Mariam",
+        "type": "Book",
+        "addedAt": "2026-12-11T16:00:00"
+    },
+    {
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "genre": "History",
+        "status": "Available",
+        "borrower": "",
+        "type": "EBook",
+        "addedAt": "2026-12-14T11:45:00"
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "genre": "Fiction",
+        "status": "Borrowed",
+        "borrower": "Davit",
+        "type": "Book",
+        "addedAt": "2026-12-16T14:20:00"
+    },
+    {
+        "title": "The Little Prince",
+        "author": "Antoine de Saint-Exupery",
+        "genre": "Fiction",
+        "status": "Available",
+        "borrower": "",
+        "type": "Book",
+        "addedAt": "2026-12-18T08:40:00"
+    }
+]
